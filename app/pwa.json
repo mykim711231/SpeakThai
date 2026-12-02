@@ -1,0 +1,12 @@
+{
+  "id": "SpeakThai",
+  "name": "SpeakThai",
+  "description": "태국어 회화 PWA",
+  "color": "#A51931",
+  "publicUrl": "https://mykim711231.github.io/SpeakThai/",
+  "basePath": "/SpeakThai/",
+  "offlineFiles": [
+    "data/course.json"
+  ],
+  "githubOwner": "mykim711231"
+}
